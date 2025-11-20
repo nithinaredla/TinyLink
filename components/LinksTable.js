@@ -64,6 +64,7 @@ export default function LinksTable({ initialLinks = [], onDeleted }) {
       <div className="flex flex-col md:flex-row md:items-center gap-3 justify-between mb-4">
         <input placeholder="Search by code or URL..." value={filter} onChange={e=>setFilter(e.target.value)} className="border rounded px-3 py-2 w-full md:w-1/2" />
         <div className="flex gap-2 items-center">
+          <a className="text-sm mr-4" href="/">refresh</a>
           <label className="text-sm">Sort:</label>
           <select value={sortBy} onChange={e=>setSortBy(e.target.value)} className="border px-2 py-1 rounded">
             <option value="created_at">Newest</option>
