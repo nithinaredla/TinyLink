@@ -83,6 +83,7 @@ export default function LinkForm({ onCreated }) {
       {success && (
         <div className="text-sm text-green-600 mb-2">
           Created <a className="underline" href={`/${success.code}`}>{success.code}</a>
+          <div className="text-xs text-gray-600">Refresh to view in the table</div>
         </div>
       )}
 
